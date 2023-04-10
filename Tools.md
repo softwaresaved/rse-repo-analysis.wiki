@@ -15,3 +15,12 @@ Can it be used for repositories that I do not have e.g. push access to?
 Component [Perceval](https://github.com/chaoss/grimoirelab-perceval): Python API for retrieving data from repository. 
 
 [Arthur](https://github.com/chaoss/grimoirelab-kingarthur): schedules and executes Perceval for larger amounts of software repositories. Uses Redis queue.
+
+## GH Archive
+
+[Link](https://www.gharchive.org/)
+
+Record public GitHub timeline, archive it and make it easily accessible.
+Data is available as raw, hourly JSON encoded events file from `data.gharchive.org`.
+Moreover, it's on Google BigQuery, which needs Google Developer access but allows SQL-like queries.
+There is a limit of 1TB data processing per month though.
