@@ -13,3 +13,13 @@ for e in events:
 ```
 
 Somehow this doesn't always return watch events, I think? It did for my own repos, but not for this repo (which is in an org space)...
+
+## Watching and Starring
+
+- WatchEvent: when someone stars a repository
+- starring: bookmark repository, no notifications or activity feed
+  - used to be called watching
+- subscribing: is now called watching, at least the concept is - not always the case in the API
+  - receive notifications for activity in a repository
+- `subscribers_count`: users who receive notifications (eye icon)
+- `watchers`, `watchers_count`, `stargazers_count`: users who bookmarked the repo (star icon)
