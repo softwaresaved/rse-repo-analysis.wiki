@@ -12,7 +12,7 @@ for e in events:
     print((e.type, e.actor.login, e.created_at))
 ```
 
-Somehow this doesn't always return watch events, I think? It did for my own repos, but not for this repo (which is in an org space)...
+This doesn't seem to always return watch events - It did for my own repos, but not for this repo (which is in an org space)...
 
 ## Watching and Starring
 
