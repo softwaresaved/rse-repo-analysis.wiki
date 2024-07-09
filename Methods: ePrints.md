@@ -96,4 +96,4 @@ The resulting CSV file `cleaned_urls_<eprints-repo>_<date-range>_<domain>.csv` h
 | `page_no` | `int` | number of the page the link was found on | the first page is denoted as 0 |
 | `domain_url` | `str` | extracted link to the domain | |
 | `pattern_cleaned_url` | link after pattern cleaning | uses regular expression |
-| `github_user_cleaned_url` | link after validating through GitHub API | as described above |
+| `github_user_cleaned_url` | repository ID (`<username>/<reponame>`) after validating through GitHub API | as described above |
