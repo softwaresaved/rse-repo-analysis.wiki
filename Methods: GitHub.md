@@ -88,16 +88,16 @@ We did not collect data indicating whether the fork was active or had ever recei
 
 | column name | type | description | comment |
 | --- | --- | --- | --- |
-| github_user_cleaned_url | `str` | GitHub repository ID (`user/repo`) | might have a different name depending on the `-n` attribute passed to the script |
-| date | `datetime` | time of fork event | |
-| user | `str` | GitHub username of the user who forked the repository | |
+| `github_user_cleaned_url` | `str` | GitHub repository ID (`user/repo`) | might have a different name depending on the `-n` attribute passed to the script |
+| `date` | `datetime` | time of fork event | |
+| `user` | `str` | GitHub username of the user who forked the repository | |
 
 `stars.csv`:
 | column name | type | description | comment |
 | --- | --- | --- | --- |
-| github_user_cleaned_url | `str` | GitHub repository ID (`user/repo`) | might have a different name depending on the `-n` attribute passed to the script |
-| date | `datetime` | time of star event | |
-| user | `str` | GitHub username of the user who starred the repository | |
+| `github_user_cleaned_url` | `str` | GitHub repository ID (`user/repo`) | might have a different name depending on the `-n` attribute passed to the script |
+| `date` | `datetime` | time of star event | |
+| `user` | `str` | GitHub username of the user who starred the repository | |
 
 ## Issues
 
@@ -107,9 +107,9 @@ The resulting file has a row for each issue in each repository.
 `issues.csv`:
 | column name | type | description | comment |
 | --- | --- | --- | --- |
-| github_user_cleaned_url | `str` | GitHub repository ID (`user/repo`) | might have a different name depending on the `-n` attribute passed to the script |
-| state | `str` | one of `open` or `closed` | |
-| created_at | `datetime` | issue creation time | |
-| user | `str` | GitHub username of the issue author | |
-| closed_at | `datetime` | issue closing time | `None` if it is still open |
-| closed_by | `str` | GitHub username of the user who closed the issue | `None` if it is still open |
+| `github_user_cleaned_url` | `str` | GitHub repository ID (`user/repo`) | might have a different name depending on the `-n` attribute passed to the script |
+| `state` | `str` | one of `open` or `closed` | |
+| `created_at` | `datetime` | issue creation time | |
+| `user` | `str` | GitHub username of the issue author | |
+| `closed_at` | `datetime` | issue closing time | `None` if it is still open |
+| `closed_by` | `str` | GitHub username of the user who closed the issue | `None` if it is still open |
