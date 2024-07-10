@@ -1,5 +1,3 @@
-# Methods: GitHub
-
 A whole breadth of information is extracted using the GitHub API.
 Each of the crawling scripts expects a CSV file with a column that contains the GitHub repository IDs - the name of that column is configurable.
 

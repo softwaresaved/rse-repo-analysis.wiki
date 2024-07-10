@@ -1,5 +1,3 @@
-# Tools
-
 ## Augur
 
 Huge tool to build database of info from Git repositories. [Link to resulting schema](https://oss-augur.readthedocs.io/en/main/schema/toc.html).

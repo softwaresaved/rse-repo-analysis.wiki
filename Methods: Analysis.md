@@ -1,5 +1,3 @@
-# Methods: Analysis
-
 We produced several datasets from the data we collected from ePrints repositories and GitHub, as well as visualisations.
 
 ## Repository mention intent

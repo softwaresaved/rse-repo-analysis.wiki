@@ -1,5 +1,3 @@
-# GitHub API
-
 Useful snippets for reference.
 
 Events:

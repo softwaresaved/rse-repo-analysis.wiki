@@ -1,5 +1,3 @@
-# Methods: ePrints
-
 Each ePrints repository is processed separately and will produce its own files.
 These were later merged into one, disregarding any entries without any detected GitHub links.
 

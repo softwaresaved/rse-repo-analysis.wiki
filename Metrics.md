@@ -1,7 +1,3 @@
-# Metrics
-
-## CHAOSS
-
 [Community Health Analytics in Open Software](https://chaoss.community/)
 
 ### Software metrics
