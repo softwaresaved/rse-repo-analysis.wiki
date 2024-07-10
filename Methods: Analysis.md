@@ -56,26 +56,37 @@ The resulting data files are:
 `aggregated_timeline.csv`:
 | column name | type | description | comment |
 | --- | --- | --- | --- |
-| `github_user_cleaned_url` | 
-| `week_since_repo_creation` |
-| `closed_count` |
-| `open_count` |
-| `active_contributors` |
-| `contributors` |
-| `forks_count` |
-| `stars_count` |
-| `ownership_added` |
-| `usage_added` |
-| `citation_added` |
-| `citation_file_added` |
-| `contributing_file_added` |
-| `paper_published` |
+| `github_user_cleaned_url` | `str` | GitHub repository ID | |
+| `week_since_repo_creation` | `int` | week since repository creation | increasing with repo creation being week 0 |
+| `closed_count` | `int` | number of closed issues for this repository in that week | total number of closed issues up to and in that week, *not* the number of issues closed *in* that week |
+| `open_count` | `int` | number of open issues in that week | as for `closed_count` |
+| `active_contributors` | `int` | number of active contributors in that week | a contributor is considered active if they have made at least one commit to the main branch in the last 12 weeks |
+| `contributors` | `int` | number of users who have ever made a commit to the main branch between repository creation and that week | |
+| `forks_count` | `int` | number of forks up until and in that week | |
+| `stars_count` | `int` | number of stars up until and in that week | |
+| `ownership_added` | `bool` | whether an ownership keyword was added to the README file in that week | addition means that the line showed up in commit additions |
+| `usage_added` | `bool` | whether a usage keyword was added to the README file in that week | as for `ownership_added` |
+| `citation_added` | `bool` | whether a citation keyword was added to the README file in that week | as for `ownership_added` |
+| `citation_file_added` | `bool` | whether a `CITATION.cff` file was added in that week | |
+| `contributing_file_added` | `bool` | whether a `CONTRIBUTING.md` file was added | |
+| `paper_published` | `bool` | whether a publication citing this repository was published that week | based on ePrints `date` field with potential limitations as outlined elsewhere |
 
 
 `aggregated_commit_author_timeline.csv`:
 | column name | type | description | comment |
 | --- | --- | --- | --- |
+| `github_user_cleaned_url` | `str` | GitHub repository ID | |
+| `author` | `str` | username of a contributor to the repository | |
+| `week_since_repo_creation` | `int` | week since repository creation | increasing with repo creation being week 0 |
+| `commits` | `int` | number of commits made by `author` in `week_since_repo_creation` | |
+| `active_contributors` | `bool` | whether `author` is considered an active contributor in this week | a contributor is considered active if they have made at least one commit to the main branch in the last 12 weeks |
 
 `aggregated_issue_user_timeline.csv`:
 | column name | type | description | comment |
 | --- | --- | --- | --- |
+| `github_user_cleaned_url` | `str` | GitHub repository ID | |
+| `week_since_repo_creation` | `int` | week since repository creation | increasing with repo creation being week 0 |
+| `user` | `str` | username of user who interacts with the repository's issues | |
+| `created_count` | `int` | number of issues created by `user` in `week_since_repo_creation` in the repository | |
+| `closed_count` | `int` | number of issues closed by `user` in `week_since_repo_creation` in the repository | |
+| `user_status` | `str` | one of `[inactive', 'opening', 'both', 'closing']` | `opening` if at least one issue opened in last 12 weeks, `closing` if at least one issue closed in last 12 weeks, `both` if both apply, `inactive` otherwise |
