@@ -60,12 +60,12 @@ There are two resulting CSV files.
 
 ## Contributions
 
-The commit history of the main branch is extracted for each repository.
-Because of the way the GitHub API reports contributions, there are some limitations to this method.
+The contribution statistics of each contributor is extracted for each repository.
+Because of the way the GitHub API reports contributions, there are some limitations to this method (merge commits are not recorded).
 <!-- Merge requests are attributed to the person who merges the branch, not to the person who started the request. -->
-Merge commits are not recorded:
+<!-- Merge commits are not recorded:
 Any commits made by the person who contributed to the merge request are not reflected in the commit history of the main branch.
-This means that a good practice workflow (fork and subsequent merge request) will leave no trace linking to the actual contributor in our data.
+This means that a good practice workflow (fork and subsequent merge request) will leave no trace linking to the actual contributor in our data. -->
 
 The resulting file is `contributions.csv`, which contains one row for each commit author and week of repository life for each repository.
 
